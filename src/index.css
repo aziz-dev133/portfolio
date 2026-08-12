@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Pytone one";
+    src: url('./assets/fonts/Paytone_One/PaytoneOne-Regular.ttf') format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Caveat";
+    src: url('./assets/fonts/Caveat/Caveat-VariableFont_wght.ttf') format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Outfit Thin;
+    src: url('./assets/fonts/Outfit/Outfit-VariableFont_wght.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Bungee;
+    src: url('./assets/fonts/Bungee/Bungee-Regular.ttf');
+    /* font-weight: 400; */
+    /* font-style: normal; */
+}
+@font-face{
+    font-family:Sekuya;
+    src:url("./assets/fonts/Sekuya/Sekuya-Regular.ttf");
+}
+@theme{
+       --font-pytone:'Pytone one',sans-serif;
+    --font-caveat:'Caveat',cursive; 
+    --font-outfit:'Outfit Thin',serif;
+    --font-bungee:"Bungee";
+    --font-sekuya:"Sekuya";
+}
+@layer base{
+    body{
+        @apply bg-gray-950 ;    
+    }
+    html{
+        scroll-behavior: smooth;
+        
+    }
+}
+
+
+/* animation for navbar in small devices */
+@keyframes fade-in {
+        from{
+            opacity: 0;
+            transform: translateX(20px);
+            /* transform:rotateX(90deg) ; */
+            filter: blur(10px);
+        }
+        to{
+            opacity: 1;
+             transform: translateX(0px);
+              /* transform:rotateY(-90deg) ; */
+              /* transform:rotateY(90deg) ; */
+              
+             filter: blur(0);
+            }
+            
+        }
+        .animate-fade-in{
+            animation:fade-in .4s   ;
+            
+
+    }
+    /* animation for a box hero section  */
+    @keyframes giga {
+        from{
+            opacity: 0;
+            /* transform: translateX(200px); */
+            transform: translateY(-100px);
+            transform:rotateX(180deg) ;
+            filter: blur(10px);
+        }
+        to{
+            opacity: 1;
+             transform: translateX(0px);
+             filter: blur(0);
+            }
+            
+        }
+        .animate-giga{
+            animation:giga 3s   ;
+            
+
+    }
+    @keyframes giga2 {
+        from{
+            opacity: 0;
+            /* transform: translateX(-200px); */
+            /* transform: translateY(-100px); */
+            transform:rotateY(34deg) ;
+            filter: blur(5px);
+        }
+        to{
+            opacity: 1;
+             transform: translateX(0px);
+             
+            
+              
+             filter: blur(0);
+            }
+            
+        }
+        .animate-giga2{
+            animation:giga2 3s   ;
+            
+
+    }
+
+        @keyframes slow_moving{
+        0%{
+            transform: translateX(0,0);
+            
+        }
+        25%{
+            transform: translate(20px,90px);
+           
+        }
+        50%{
+            transform: translate(15px,-19px);
+           
+        } 
+        75%{
+            transform: translate(20px,-10px);
+           
+        }
+        100%{
+            transform: translate(0,0);
+        }  
+    }
+
+
+    
+   @keyframes for_skills{
+    0%{ 
+         transform: translateX(0px); 
+    } 
+     25%{
+        transform: translateX(-20px);
+    }
+    50%{
+        transform: translateX(-30px);
+    }
+    75%{
+        transform: translateX(-40px);
+    } 
+     100%{
+        transform: translateX(-100%);
+    }
+
+  }
+  .animate-for_skills{
+    animation: for_skills 10s  linear infinite ;
+  } 
+
+  @keyframes marquee{
+    /* from{
+        transform: translateX(0%);
+    }
+    to{
+        transform: translateX(-50%);
+    } */
+     0% {
+        transform: translateX(0);
+     }
+     100% {
+        transform: translateX(-50%);
+     }
+  }
+  .animate-marquee{
+    animation: marquee 10s linear infinite;
+    will-change:right;
+  }
