@@ -57,7 +57,7 @@ import { motion } from "motion/react";
 const information = [
   {
     label: "Name",
-    value: "Aziz",
+    value: "Abdul Aziz Bayani",
   },
   {
     label: "Birthday",

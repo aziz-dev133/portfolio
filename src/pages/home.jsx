@@ -89,7 +89,7 @@
 import Button from "../components/common/Button";
 import { motion } from "motion/react";
 
-import hero_bg from "/images/IMG_20251029_144155.jpg";
+import hero_bg from "/images/image_b6f08c16-1.png";
 import cv from "../../public/resume_final.png";
 
 function Hero() {
@@ -317,7 +317,7 @@ function Hero() {
 
           {/* Available badge */}
           <div
-            className=" absolute -right-2 lg:bottom-25 bottom-20  px-4 py-2 flex items-center gap-2 bg-cyan-950 border border-cyan-800 rounded-full z-10 " >
+            className=" absolute -right-2 lg:bottom-25 md:bottom-17 bottom-20  px-4 py-2 flex items-center gap-2 bg-cyan-950 border border-cyan-800 rounded-full z-10 " >
             <span className="relative flex w-3 h-3">
               <span className="absolute inline-flex w-full h-full rounded-full bg-green-400 opacity-75 animate-ping" />
               <span className="relative inline-flex w-3 h-3 rounded-full bg-green-400" />

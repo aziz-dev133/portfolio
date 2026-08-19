@@ -111,7 +111,7 @@ function Contact() {
                   title="whatsapp"
                   className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-700 text-slate-300 transition hover:border-cyan-400 hover:text-cyan-400"
                 >
-                  <FaWhatsapp size={19} />
+                  <FaWhatsapp size={19} />l
                 </a>
                 <a
                   href=""
