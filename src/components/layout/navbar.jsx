@@ -26,7 +26,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-[90%] rounded-2xl m-auto bg-slate-950/90  border-b border-slate-800/60">
-      <div className="w-[90%] max-w-7xl h-20 mx-auto flex items-center justify-around">
+      <div className="w-[90%] max-w-7xl h-20 mx-auto flex items-center  justify-between ">
 
         {/* Logo */}
      
@@ -89,6 +89,7 @@ export default function Navbar() {
               hover:scale-105
               transition-transform
               duration-300
+              
             "
           />
         </a>
